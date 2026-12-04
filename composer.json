@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/ocbinarynullparser-ls",
-    "description": "OpenContent Binary Null Parser",
+    "name": "se7enxweb/ocbinarynullparser",
+    "description": "A null parser that keeps binary files out of the Exponential search index.",
     "type": "exponential-extension",
     "authors": [        
         {
